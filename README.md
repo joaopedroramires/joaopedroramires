@@ -1,58 +1,47 @@
-<div align="center">
-
 # João Pedro Ramires
 
-**Desenvolvedor Web • Analista de Sistemas**
+**Desenvolvedor Web | Analista de Sistemas**
 
-PHP · MySQL · JavaScript · Automação de processos
+Desenvolvo sistemas de gestão, automatizo rotinas administrativas e crio sites para empresas. Sou formado em Análise e Desenvolvimento de Sistemas pela Estácio e atuo no Exército Brasileiro, onde desenvolvo e mantenho aplicações internas.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jo%C3%A3o%20Pedro%20Ramires-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaopedroramires/)
-
-Porto Alegre, RS · Brasil
-
-</div>
-
----
-
-## Sobre mim
-
-Sou formado em Análise e Desenvolvimento de Sistemas pela Estácio e atuo no desenvolvimento e na manutenção de sistemas web voltados à solução de problemas reais.
-
-Minha experiência profissional no Exército Brasileiro me aproximou de desafios de gestão, organização de informações e automação de rotinas administrativas. Desenvolvo soluções com foco em regras de negócio, usabilidade e redução de tarefas manuais.
-
-Busco oportunidades em desenvolvimento de software, especialmente back-end e desenvolvimento web, além de análise de sistemas.
+[Portfólio profissional](https://portfolio.ramiresweb.com.br/) · [LinkedIn](https://www.linkedin.com/in/joaopedroramires/)
 
 ## Tecnologias
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+PHP · MySQL · SQL · JavaScript · HTML · CSS · WordPress
 
-**Áreas de atuação:** desenvolvimento web, bancos de dados relacionais, análise de requisitos, regras de negócio, automação e implantação de aplicações.
+Análise de requisitos, regras de negócio, automação, manutenção e implantação de aplicações web.
 
-## Projetos selecionados
+## Sistemas
 
-| Projeto | Descrição |
+| Projeto | Funcionalidades | Case técnico |
+| --- | --- | --- |
+| ESCALA 3.0 | Geração de escalas, afastamentos, trocas, documentos e gestão de assinaturas | [Documentação](projetos/escala.md) |
+| IMOB CRM | Kanban, gestão de clientes, documentos e indicadores comerciais | [Documentação](projetos/imob-crm.md) |
+| TAF | Avaliações físicas, classificação automática e relatórios | [Documentação](projetos/taf.md) |
+
+## Sites comerciais
+
+| Projeto | Aplicação |
 | --- | --- |
-| Gestão de avaliações físicas (TAF) | Sistema voltado à organização e ao gerenciamento de avaliações físicas. |
-| Gestão e automação de escalas | Aplicação web com regras de distribuição, organização de escalas e controle de acesso. Em evolução para um modelo SaaS, com gerenciamento de assinaturas, usuários e permissões. |
-| Gestão imobiliária | Projeto web voltado ao cadastro e à gestão de imóveis, vendas e reservas. |
+| [Studio Glow & Academy](https://ostudioglow.com.br/) | Site institucional, serviços e cursos |
+| [Barbearia Legado](https://barbearialegado01.com.br/) | Serviços, planos e integração de agendamento |
+| [Sechi Imóveis](https://sechiimoveis.com.br/) | Site imobiliário em WordPress |
 
-> Projetos internos e proprietários são apresentados apenas em nível descritivo. Demonstrações públicas devem utilizar dados fictícios e respeitar as permissões de divulgação.
+[Conheça os projetos comerciais](projetos/sites-comerciais.md)
 
-## Formação e cursos
+## Formação
 
-- **Análise e Desenvolvimento de Sistemas** — Estácio (2021–2024)
-- **Programador Front-End** — SENAI-RS (2024)
-- **Montador e Reparador de Microcomputadores** — SENAI-RS (2023)
+**Análise e Desenvolvimento de Sistemas — Estácio (2021–2024)**
 
-## Oportunidades profissionais
+Cursos: Programador Front-End; Programação de Sistemas de Informação; Desenvolvimento Rápido de Aplicações em Python para Cloud, IoT e Big Data; Montador e Reparador de Microcomputadores; Excel 2021.
 
-Tenho interesse em posições de desenvolvimento PHP, desenvolvimento web, back-end e análise de sistemas, com preferência por oportunidades remotas ou em Santa Catarina.
+## Contato
 
-**Disponibilidade para início:** março de 2027.
+Busco oportunidades em desenvolvimento web, back-end e análise de sistemas.
 
-[Entre em contato pelo LinkedIn](https://www.linkedin.com/in/joaopedroramires/).
+[LinkedIn](https://www.linkedin.com/in/joaopedroramires/) · [Portfólio](https://portfolio.ramiresweb.com.br/)
 
+---
+
+Este repositório reúne documentação de portfólio. Os sistemas proprietários, dados de produção e credenciais não são distribuídos aqui.
