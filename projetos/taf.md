@@ -18,6 +18,13 @@ O desafio técnico é manter a classificação coerente entre a interface, o arm
 
 A versão demonstrativa contém dados fictícios e não depende do ambiente institucional original.
 
-[Ver imagens e demonstração no portfólio](https://portfolio.ramiresweb.com.br/#projetos) · [Voltar ao perfil](../README.md)
+## Como tratar uma prova que não se aplica
+
+A sustentação aparece na tabela de referência. Na versão demonstrativa, a tela de lançamento mostra “Não aplicável” e o cálculo da menção final desconsidera essa prova. Registrar zero nesse campo mudaria o significado do resultado.
+
+A suíte de testes dos índices verificou **1.379 classificações nos limites das faixas**. Esses casos ajudam a identificar quando uma marca exata, no ponto de mudança entre duas menções, cai na faixa errada.
+
+[Ver imagens no portfólio](https://portfolio.ramiresweb.com.br/#projetos) · [Voltar ao perfil](../README.md)
 
 O código-fonte e os dados de produção não são distribuídos neste repositório.
+

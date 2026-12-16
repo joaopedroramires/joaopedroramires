@@ -19,6 +19,13 @@ O sistema também evoluiu para um modelo SaaS, com gerenciamento de contas e per
 
 A apresentação utiliza uma versão demonstrativa independente, com dados fictícios.
 
-[Ver imagens e demonstração no portfólio](https://portfolio.ramiresweb.com.br/#projetos) · [Voltar ao perfil](../README.md)
+## Quando a disponibilidade muda
+
+Imagine que uma pessoa já escalada registre um afastamento. Antes de escolher uma substituição, preciso saber quem está disponível naquele dia. Depois entram os critérios de distribuição e o histórico de serviços.
+
+[Veja a consulta em SQLite e os três testes de datas](disponibilidade.md).
+
+[Ver imagens no portfólio](https://portfolio.ramiresweb.com.br/#projetos) · [Voltar ao perfil](../README.md)
 
 O código-fonte e os dados de produção não são distribuídos neste repositório.
+
